@@ -1,4 +1,4 @@
-Resume Website
+# Resume Website
 
 [![CI/CD](https://github.com/gomslhi/projectgomsil-resume/actions/workflows/deploy.yml/badge.svg)](https://github.com/gomslhi/projectgomsil-resume/actions/workflows/deploy.yml)
 
