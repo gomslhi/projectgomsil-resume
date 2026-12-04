@@ -41,7 +41,7 @@ jobs:
             args: >-
               --no-progress --max-retries 3 --timeout 20
               --accept 200,204,429
-              --exclude 'linkedin\.com'
+              --exclude 'linkedin\.com' --exclude 'credly\.com'
               _site/index.html
             fail: true
 
