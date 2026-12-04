@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/style.css?v=3.9">
+    <link rel="stylesheet" href="assets/style.css?v=4.0">
 </head>
 
 <body>
@@ -417,12 +417,17 @@
                                     <span class="cert-issuer-icon">☁️</span>
                                     <span>AWS</span>
                                 </div>
+                                <button type="button" class="cert-badge-btn" aria-pressed="false"
+                                    aria-label="Enlarge AWS re/Start Graduate badge">
+                                    <img class="cert-badge-img" src="assets/aws-re-start-graduate.png"
+                                    alt="AWS re/Start Graduate badge" width="72" height="72" loading="lazy">
+                                </button>
                             </div>
                             <h3 class="cert-name">AWS re/Start Graduate (Cloud Practitioner Training)</h3>
                         </div>
                         <div class="cert-footer">
                             <span class="cert-date">Completed November 2026</span>
-                            <a href="#" class="cert-verify" target="_blank" rel="noopener noreferrer">Verify ↗</a>
+                            <a href="https://www.credly.com/badges/b0380328-11d0-4ba6-a3bc-6cc6b0e304df/public_url" class="cert-verify" target="_blank" rel="noopener noreferrer">Verify ↗</a>
                     </div>
                 </div>
                     <!-- Cert 2 -->

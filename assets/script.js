@@ -74,3 +74,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (textArray.length) setTimeout(type, newTextDelay + 250);
 });
+
+(function () {
+    var buttons = document.querySelectorAll('.cert-badge-btn');
+
+    function closeAll() {
+        buttons.forEach(function (b) {
+            b.classList.remove('is-zoomed');
+            b.setAttribute('aria-pressed', 'false');
+        });
+    }
+
+    buttons.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = btn.classList.contains('is-zoomed');
+            closeAll();
+            if (!open) {
+                btn.classList.add('is-zoomed');
+                btn.setAttribute('aria-pressed', 'true');
+            }
+        });
+    });
+
+    document.addEventListener('click', closeAll);
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeAll();
+    });
+})();
