@@ -96,7 +96,7 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
-          server-dir: .
+          server-dir: .\
           #dry-run: true        # hapus baris ini setelah uji pertama berhasil
           exclude: |
             **/.git*
